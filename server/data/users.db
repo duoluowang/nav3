@@ -1,0 +1,4 @@
+{"username":"wangbin","password_hash":"$2a$10$W/EdT.rAu.1.SruzV0a6j.b6VhFmMvgGqPgirZDagYDaBy4.fN3Ye","created_at":"2025-11-28T14:57:32.510Z","_id":"GoKIygAcp5VpZcAd"}
+{"username":"xiaowang","password_hash":"$2a$10$Fm5rjjnFCutOK.RYtPIH6eUnU78Clk1CMwJVFPKRuwVjqJG0DcCla","created_at":"2025-11-28T16:45:47.857Z","_id":"NCNcZJvE0EKNtiGO"}
+{"$$indexCreated":{"fieldName":"username","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"username","unique":true}}

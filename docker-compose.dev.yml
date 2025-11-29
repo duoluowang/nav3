@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  nav3:
+    image: nav3:latest
+    container_name: nav3-dev
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - DATA_DIR=/app/data
+      - JWT_SECRET=dev-secret-change-me
+      - DEV_ORIGIN=http://localhost:3000
+    volumes:
+      - nav3_data:/app/data
+volumes:
+  nav3_data:

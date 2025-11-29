@@ -1,0 +1,5 @@
+{"name":"办公","sort_order":0,"user_id":"NCNcZJvE0EKNtiGO","created_at":"2025-11-28T16:46:12.630Z","card_bg_color":"#977272","card_bg_opacity":0,"_id":"8bGOjDEIltXzREzV"}
+{"name":"示例数据","sort_order":1,"user_id":"GoKIygAcp5VpZcAd","created_at":"2025-11-28T15:10:46.739Z","_id":"FrytO0QUCq6XKUwL","card_bg_color":"#915586","card_bg_opacity":0.25}
+{"name":"AI网站","sort_order":0,"user_id":"GoKIygAcp5VpZcAd","created_at":"2025-11-28T15:19:04.579Z","_id":"vXx8wwUq7nRz7JVa","card_bg_color":"#95c9d0","card_bg_opacity":0.05}
+{"$$indexCreated":{"fieldName":"user_id","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"user_id"}}
