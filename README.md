@@ -10,7 +10,7 @@
 - 响应式设计，适配桌面与移动端
 
 ## 体验
-- [极简导航](https://wangbin.myds.me:3000)
+- [极简导航](http://wangbin.myds.me:3000)
 
 ## Docker 部署
 ```
